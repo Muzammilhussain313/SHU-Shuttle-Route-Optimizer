@@ -1,0 +1,31 @@
+{
+  "muzammil": {
+    "name": "Muzammil",
+    "pass_hash": "f071c9146d4332636644edad69c735308348f891f8f4011fe6d7c06e4522d6d3",
+    "cnic": "42101-9876543-1",
+    "phone": "03009876543",
+    "route": "Korangi"
+  },
+  "mohsin": {
+    "name": "mohsin raza",
+    "pass_hash": "692fdee2c46658cfa83bd168d18a2f45b6a07357738b1af957eb255beeca8b52",
+    "cnic": "71101-1234567-2",
+    "phone": "12345678912",
+    "route": "DHA Phase 7"
+  },
+  "ashoor": {
+    "name": "mohsin raza",
+    "pass_hash": "692fdee2c46658cfa83bd168d18a2f45b6a07357738b1af957eb255beeca8b52",
+    "cnic": "71101-1234567-2",
+    "phone": "12345678912",
+    "route": "DHA Phase 7"
+  },
+  "noman": {
+    "name": "noman",
+    "pass_hash": "a3900f0870da27aa6159ec68df59c028401e10311f7b040e5fc043ef125a694e",
+    "cnic": "12345-6789101-2",
+    "phone": "12345123451",
+    "route": "Drigh Road Station",
+    "created_at": "2026-11-13 23:36"
+  }
+}
